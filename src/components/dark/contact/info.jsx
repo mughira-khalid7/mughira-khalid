@@ -1,12 +1,14 @@
-import React, { useRef } from "react";
+import React, { useRef, useState } from "react";
 import emailjs from "emailjs-com";
 import Swal from "sweetalert2";
 
 function Info() {
   const form = useRef();
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   const sendEmail = (e) => {
     e.preventDefault();
+    setIsSubmitting(true);
 
     emailjs
       .sendForm(
@@ -17,20 +19,28 @@ function Info() {
       )
       .then(
         () => {
+          setIsSubmitting(false);
           Swal.fire({
-            title: "Message Sent! ✔",
-            text: "Thank you for reaching out. I'll get back to you soon.",
+            title: "Message Sent Successfully",
+            text: "Thank you for reaching out! I'll review your message and get back to you promptly.",
             icon: "success",
-            confirmButtonColor: "#242424",
+            confirmButtonText: "Done",
+            customClass: {
+              popup: "swal-success-modal",
+            },
           });
           form.current.reset();
         },
         () => {
+          setIsSubmitting(false);
           Swal.fire({
-            title: "❌ Failed!",
-            text: "Something went wrong. Please try again later.",
+            title: "Unable to Send Message",
+            text: "Something went wrong while delivering your message. Please reach out directly on WhatsApp or try again.",
             icon: "error",
-            confirmButtonColor: "#d33",
+            confirmButtonText: "Got It",
+            customClass: {
+              popup: "swal-error-modal",
+            },
           });
         }
       );
@@ -135,8 +145,8 @@ function Info() {
                     ></textarea>
                   </div>
                   <div className="mt-30">
-                    <button type="submit">
-                      <span className="text">Send A Message</span>
+                    <button type="submit" disabled={isSubmitting} style={{ opacity: isSubmitting ? 0.7 : 1, cursor: isSubmitting ? "not-allowed" : "pointer" }}>
+                      <span className="text">{isSubmitting ? "Sending..." : "Send A Message"}</span>
                     </button>
                   </div>
                 </div>

@@ -1483,3 +1483,191 @@ img {
   }
 }
 
+/* ====================================
+   SWEETALERT2 LUXURY DARK PORTFOLIO THEME
+   ==================================== */
+
+.swal2-container {
+  z-index: 10000 !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  background: rgba(10, 10, 10, 0.75) !important;
+  transition: all 0.3s ease-in-out !important;
+}
+
+.swal2-popup {
+  background: radial-gradient(circle at top left, #242424 0%, #131313 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 20px !important;
+  padding: 36px 30px !important;
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.85), 0 0 35px rgba(200, 243, 29, 0.05) !important;
+  font-family: 'Sora', sans-serif !important;
+  color: #ffffff !important;
+  max-width: 440px !important;
+  width: 90% !important;
+}
+
+/* Modal Title */
+.swal2-title {
+  color: #ffffff !important;
+  font-family: 'Sora', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 1.45rem !important;
+  letter-spacing: -0.01em !important;
+  margin: 18px 0 8px !important;
+  padding: 0 !important;
+}
+
+/* Modal Body Text */
+.swal2-html-container {
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-family: 'Sora', sans-serif !important;
+  font-size: 0.95rem !important;
+  line-height: 1.65 !important;
+  margin: 8px 0 24px !important;
+  padding: 0 10px !important;
+}
+
+/* Modal Icons Styling */
+.swal2-icon {
+  margin: 10px auto 10px !important;
+  border-width: 3px !important;
+}
+
+/* Success Icon */
+.swal2-icon.swal2-success {
+  border-color: var(--maincolor, #c8f31d) !important;
+  background: rgba(200, 243, 29, 0.06) !important;
+  box-shadow: 0 0 30px rgba(200, 243, 29, 0.2) !important;
+}
+
+.swal2-icon.swal2-success [class^='swal2-success-line'] {
+  background-color: var(--maincolor, #c8f31d) !important;
+  height: 4px !important;
+}
+
+.swal2-icon.swal2-success .swal2-success-ring {
+  border: 3px solid rgba(200, 243, 29, 0.3) !important;
+}
+
+.swal2-icon.swal2-success [class^='swal2-success-circular-line'],
+.swal2-icon.swal2-success .swal2-success-fix {
+  background-color: transparent !important;
+}
+
+/* Error Icon */
+.swal2-icon.swal2-error {
+  border-color: #ff4d5a !important;
+  background: rgba(255, 77, 90, 0.08) !important;
+  box-shadow: 0 0 30px rgba(255, 77, 90, 0.22) !important;
+}
+
+.swal2-icon.swal2-error [class^='swal2-x-mark-line'] {
+  background-color: #ff4d5a !important;
+  height: 4px !important;
+  border-radius: 2px !important;
+}
+
+/* Warning & Info Icons */
+.swal2-icon.swal2-warning {
+  border-color: #f59e0b !important;
+  color: #f59e0b !important;
+  background: rgba(245, 158, 11, 0.08) !important;
+  box-shadow: 0 0 30px rgba(245, 158, 11, 0.2) !important;
+}
+
+.swal2-icon.swal2-info {
+  border-color: #38bdf8 !important;
+  color: #38bdf8 !important;
+  background: rgba(56, 189, 248, 0.08) !important;
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.2) !important;
+}
+
+/* Action Buttons Container */
+.swal2-actions {
+  margin: 10px 0 0 !important;
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+  gap: 14px !important;
+}
+
+/* Confirm Button (Primary / Neon Accent) */
+.swal2-confirm {
+  background: var(--maincolor, #c8f31d) !important;
+  color: #111111 !important;
+  font-family: 'Sora', sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  padding: 13px 34px !important;
+  border-radius: 30px !important;
+  border: 1px solid var(--maincolor, #c8f31d) !important;
+  box-shadow: 0 4px 20px rgba(200, 243, 29, 0.25) !important;
+  cursor: pointer !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  outline: none !important;
+}
+
+.swal2-confirm:hover {
+  background: transparent !important;
+  color: var(--maincolor, #c8f31d) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 25px rgba(200, 243, 29, 0.4) !important;
+}
+
+.swal2-confirm:active {
+  transform: translateY(0) !important;
+}
+
+/* Custom Error Modal Confirm Button Modifier */
+.swal-error-modal .swal2-confirm {
+  background: #ff4d5a !important;
+  color: #ffffff !important;
+  border-color: #ff4d5a !important;
+  box-shadow: 0 4px 20px rgba(255, 77, 90, 0.3) !important;
+}
+
+.swal-error-modal .swal2-confirm:hover {
+  background: transparent !important;
+  color: #ff4d5a !important;
+  box-shadow: 0 6px 25px rgba(255, 77, 90, 0.45) !important;
+}
+
+/* Cancel Button */
+.swal2-cancel {
+  background: rgba(255, 255, 255, 0.05) !important;
+  color: #cccccc !important;
+  font-family: 'Sora', sans-serif !important;
+  font-weight: 600 !important;
+  font-size: 13px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.8px !important;
+  padding: 13px 28px !important;
+  border-radius: 30px !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+}
+
+.swal2-cancel:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.25) !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Close Button (if shown) */
+.swal2-close {
+  color: rgba(255, 255, 255, 0.5) !important;
+  font-family: 'Sora', sans-serif !important;
+  transition: color 0.2s ease, transform 0.2s ease !important;
+  border-radius: 50% !important;
+}
+
+.swal2-close:hover {
+  color: var(--maincolor, #c8f31d) !important;
+  transform: rotate(90deg) !important;
+}
+
